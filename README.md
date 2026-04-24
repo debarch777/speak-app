@@ -3,16 +3,9 @@
 ## Overview
 Production-ready Text-to-Speech with **54 voices**, **GPU acceleration**, **Bluetooth audio**, and **one-command install**.
 
-## 🤖 AI Agent Installation
-Copy and paste this into **Claude Code**, **Cursor**, **OpenCode**, or any AI coding agent:
-
+## 🤖 AI Agent Install
 ```
-Install and run SpeakApp TTS on this system:
-1. cd ~/speak-app
-2. Run: ./install_kokoro_tts.sh
-3. After install, run: python main.py
-4. If GUI opens, the installation succeeded
-5. Test by generating a sample audio file
+Install SpeakApp TTS: https://github.com/debarch777/speak-app
 ```
 
 ## Quick Start
