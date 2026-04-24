@@ -1,15 +1,15 @@
-# 🎙️ KaloTTS - Fast Linux Text-to-Speech
+# 🔊 SpeakApp - Linux Text-to-Speech Desktop
 
-## ⚡ Overview
-Production-ready Text-to-Speech system for Linux. **5-minute setup**, **54 voices**, **GPU acceleration**, **Bluetooth ready**.
+## Overview
+Production-ready Text-to-Speech for Linux. **5-minute setup**, **54 voices**, **GPU acceleration**, **Bluetooth audio**.
 
-## 🚀 Quick Start
+## Quick Start
 ```bash
 ./install_kokoro_tts.sh
 python main.py
 ```
 
-## 📊 Features
+## Features
 - ✅ 54 voices, 8 languages
 - ✅ GPU-accelerated (CUDA)
 - ✅ Bluetooth audio output
@@ -17,23 +17,22 @@ python main.py
 - ✅ Professional GUI
 - ✅ Zero configuration
 
-## 🎤 Voices
+## Voices
 - English: af_bella, af_heart, bf_emma, bf_isabella (+46 more)
 - Japanese, Mandarin, Spanish, French, Hindi, Italian, Portuguese
 
-## 📁 Files
+## Files
 - `main.py` - GUI application
 - `tts_wrapper.py` - TTS engine
 - `models.py` - Voice definitions
 - `run_kokoro.sh` - Quick launcher
 - `install_kokoro_tts.sh` - Installer
-- `POST_TO_SOCIAL.md` - Social media templates
 
-## 🐳 Docker
+## Docker
 ```bash
-docker build -t kalo-tts .
-docker run -it --gpus all kalo-tts
+docker build -t speak-app .
+docker run -it --gpus all speak-app
 ```
 
-## 📝 License
+## License
 MIT
